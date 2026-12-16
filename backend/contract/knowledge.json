@@ -1,8 +1,8 @@
 {
-  "group_id": "TEST-G001",
-  "cable_code": "TEST-CABLE",
-  "brand": "DEMO",
-  "catalog_url": null,
+  "group_id": "G001",
+  "cable_code": "GLOBALFLEX-JZ",
+  "brand": "XBK KABEL",
+  "catalog_url": "https://www.xbk-kabel.de/wp-content/uploads/2026/05/GLOBALFLEX-JZ_OZ.pdf",
   "verified": false,
   "specs": {
     "applications": [],
@@ -17,13 +17,33 @@
   "sources": [],
   "variants": [
     {
-      "variant_id": "TEST-V001",
-      "original_description": "TEST-CABLE 4X1.5MM2, GREY",
-      "brand_origin": "DEMO",
+      "variant_id": "V0001",
+      "original_description": "300/500V GLOBALFLEX-JZ 4X0.5MM2, GREY",
+      "brand_origin": "XBK KABEL /GERMANY",
       "cores": 4,
-      "size_mm2": 1.5,
+      "size_mm2": 0.5,
       "colour": "GREY",
-      "source_row": null,
+      "source_row": 1393,
+      "verified": false
+    },
+    {
+      "variant_id": "V0002",
+      "original_description": "300/500V GLOBALFLEX-JZ 3X0.75MM2, GREY",
+      "brand_origin": "XBK KABEL /GERMANY",
+      "cores": 3,
+      "size_mm2": 0.75,
+      "colour": "GREY",
+      "source_row": 1449,
+      "verified": false
+    },
+    {
+      "variant_id": "V0003",
+      "original_description": "300/500V GLOBALFLEX-JZ 3X1.0MM2, GREY",
+      "brand_origin": "XBK KABEL /GERMANY",
+      "cores": 3,
+      "size_mm2": 1,
+      "colour": "GREY",
+      "source_row": 1569,
       "verified": false
     }
   ]
