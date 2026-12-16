@@ -1,0 +1,25 @@
+{
+  "requirements": {
+    "application": "control",
+    "shielding": true,
+    "armour": null,
+    "environment": "indoor",
+    "operating_condition": null,
+    "marine_certification": null,
+    "voltage": null,
+    "temperature_c": null,
+    "cores": 4,
+    "size_mm2": 1.5,
+    "colour": null,
+    "quantity_m": 200
+  },
+  "evidence": {
+    "application": "điều khiển",
+    "shielding": "chống nhiễu",
+    "cores": "4x1,5 mm²",
+    "size_mm2": "4x1,5 mm²",
+    "environment": "trong nhà",
+    "quantity_m": "200m"
+  },
+  "issues": []
+}

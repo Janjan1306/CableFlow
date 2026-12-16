@@ -1,0 +1,30 @@
+{
+  "group_id": "TEST-G001",
+  "cable_code": "TEST-CABLE",
+  "brand": "DEMO",
+  "catalog_url": null,
+  "verified": false,
+  "specs": {
+    "applications": [],
+    "shielding": null,
+    "armour": null,
+    "environments": [],
+    "operating_conditions": [],
+    "marine_certification": null,
+    "voltages": [],
+    "temperature_range_c": null
+  },
+  "sources": [],
+  "variants": [
+    {
+      "variant_id": "TEST-V001",
+      "original_description": "TEST-CABLE 4X1.5MM2, GREY",
+      "brand_origin": "DEMO",
+      "cores": 4,
+      "size_mm2": 1.5,
+      "colour": "GREY",
+      "source_row": null,
+      "verified": false
+    }
+  ]
+}

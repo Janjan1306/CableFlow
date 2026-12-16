@@ -1,0 +1,10 @@
+{
+  "status": "needs_info",
+  "missing": [
+    "operating_condition",
+    "voltage"
+  ],
+  "issues": [],
+  "draft": "Dạ anh/chị cho em hỏi cáp lắp cố định, di chuyển liên tục hay dùng cho thiết bị cầm tay ạ? Anh/chị cần cấp điện áp nào ạ?",
+  "recommendations": []
+}
